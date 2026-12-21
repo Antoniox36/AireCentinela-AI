@@ -106,7 +106,7 @@ backend. Las opciones disponibles son:
 
 | Opción | Predeterminado | Función |
 | --- | --- | --- |
-| `--port` | `AIRECENTINELA_PORT` o `COM3` | Puerto serial del dispositivo. |
+| `--port` | `AIRECENTINELA_PORT` o `COM6` | Puerto serial del dispositivo. |
 | `--baudrate` | `9600` | Velocidad de comunicación serial. |
 | `--csv` | `data/datos_ambientales.csv` | Ruta del archivo de historial. |
 

@@ -991,7 +991,7 @@ class VentanaAireCentinela(QMainWindow):
             df = pd.read_csv(RUTA_CSV)
             if df.empty:
                 self.lbl_estado_flujo.setText(
-                    "Estado del flujo: CSV vacío (0 filas). Verifica que COM6 esté enviando JSON."
+                    "Estado del flujo: CSV vacío (0 filas). Verifica que el Arduino envíe JSON por el puerto configurado."
                 )
                 self.etiqueta_ia.setText("ESPERANDO DATOS (0 FILAS)")
                 return

@@ -115,7 +115,7 @@ AireCentinela-AI/
    ```
    *Opciones útiles de `main.py`:*
    * `python main.py --limpiar`: Borra el historial CSV anterior antes de iniciar una nueva sesión.
-   * `python main.py --port COM6`: Especifica manualmente el puerto serial.
+   * `python main.py --port COM4`: Usa COM4 en esta sesión. Si omites `--port`, se usa `AIRECENTINELA_PORT` y, si no está definida, `COM6`.
    * `python main.py --sin-hardware`: Abre el dashboard para revisar datos guardados o demostrar la interfaz sin Arduino conectado.
 
 3. **Ejecutar pruebas individuales:**
