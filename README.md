@@ -6,6 +6,8 @@
 
 ---
 
+[Explorar el monitor con datos simulados](https://antoniox36.github.io/proyectos/airecentinela/)
+
 ## 📌 Descripción General
 
 **Aire Centinela AI** es una estación de monitoreo ambiental inteligente en tiempo real diseñada para la captura, almacenamiento, interpretación y análisis autónomo de la calidad del aire interior y microclimas.
@@ -103,10 +105,11 @@ AireCentinela-AI/
 
 ## 🚀 Instalación y Ejecución Rápida
 
-1. **Activar el entorno virtual e instalar dependencias:**
+1. **Crear el entorno virtual e instalar las dependencias desde la raíz del proyecto:**
    ```powershell
-   .\venv\Scripts\activate
-   pip install -r requirements.txt
+   python -m venv venv
+   .\venv\Scripts\Activate.ps1
+   python -m pip install -r requirements.txt
    ```
 
 2. **Ejecutar el sistema completo con un solo comando:**
